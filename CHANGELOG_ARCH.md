@@ -1,1 +1,2 @@
 - [1] perf: optimize 2D KD-Tree nearest-neighbor search pruning
+- [2] feat: implement multi-threaded batch KD-Tree node insertion
