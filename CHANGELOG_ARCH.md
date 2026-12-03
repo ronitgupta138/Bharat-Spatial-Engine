@@ -1,0 +1,1 @@
+- [1] perf: optimize 2D KD-Tree nearest-neighbor search pruning
