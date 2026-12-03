@@ -3,3 +3,4 @@
 - [3] test: add benchmark suite comparing KD-Tree vs brute-force lookup
 - [4] refactor: modularize trigram text similarity indexing
 - [5] fix: handle memory alignment during massive spatial queries
+- [6] docs: document spatial query complexity benchmarks
