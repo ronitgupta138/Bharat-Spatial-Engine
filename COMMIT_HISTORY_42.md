@@ -1,0 +1,1 @@
+- feat(spatial): 2D KD-Tree index construction
