@@ -1,3 +1,4 @@
 - feat(spatial): 2D KD-Tree index construction
 - feat(trigram): fuzzy location autocomplete
 - feat(query): radius & bounding box range search
+- perf(simd): vectorized distance intrinsics
