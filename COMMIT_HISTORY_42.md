@@ -2,3 +2,4 @@
 - feat(trigram): fuzzy location autocomplete
 - feat(query): radius & bounding box range search
 - perf(simd): vectorized distance intrinsics
+- test(spatial): 38k+ QPS concurrent test
